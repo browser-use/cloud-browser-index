@@ -1,0 +1,97 @@
+{
+  "checked": "2026-12-08",
+  "fields": {
+    "browser_hour": "List price per browser-hour on the public pricing page",
+    "residential_proxy": "List price for residential or home-IP proxy traffic",
+    "stealth_captcha_no_paid_plan": "Can you get stealth mode and CAPTCHA solving without a paid monthly plan?",
+    "subscription": "Is a monthly plan needed to keep running past the free allowance?",
+    "hipaa_baa": "Is a HIPAA BAA offered, and on which plan?",
+    "self_host": "Can you run it on your own infrastructure?"
+  },
+  "providers": [
+    {
+      "name": "Anchor",
+      "website": "https://anchorbrowser.io",
+      "browser_hour": "$0.05, plus $0.01 per browser created",
+      "residential_proxy": "$8/GB",
+      "stealth_captcha_no_paid_plan": "No. CAPTCHA from $50/mo, full stealth from $2,000/mo",
+      "subscription": "Yes, past 5 free credits a month",
+      "hipaa_baa": "Enterprise plan",
+      "self_host": "Bring your own cloud or on-prem, Enterprise plan",
+      "sources": ["https://docs.anchorbrowser.io/pricing", "https://anchorbrowser.io/pricing"],
+      "checked": "2026-12-08"
+    },
+    {
+      "name": "Browser Use Cloud",
+      "website": "https://browser-use.com",
+      "browser_hour": "$0.06 (US projects created before 2026-11-13 keep $0.02)",
+      "residential_proxy": "$5/GB",
+      "stealth_captcha_no_paid_plan": "Yes, included in the browser-hour price",
+      "subscription": "No, pay as you go after a $1 one-time credit",
+      "hipaa_baa": "Every plan, self-serve (US region)",
+      "self_host": "On-prem for enterprise, through sales",
+      "sources": ["https://browser-use.com/pricing"],
+      "checked": "2026-12-08"
+    },
+    {
+      "name": "Browserbase",
+      "website": "https://www.browserbase.com",
+      "browser_hour": "$0.12 on the $20/mo plan, $0.10 on the $99/mo plan",
+      "residential_proxy": "$12/GB or $10/GB by plan",
+      "stealth_captcha_no_paid_plan": "No. From the $20/mo plan",
+      "subscription": "Yes, past 1 free browser hour",
+      "hipaa_baa": "Scale/Enterprise, through sales",
+      "self_host": "No. Cloud only, private cloud options for large enterprise",
+      "sources": ["https://www.browserbase.com/pricing"],
+      "checked": "2026-12-08"
+    },
+    {
+      "name": "Browserless",
+      "website": "https://www.browserless.io",
+      "browser_hour": "About $0.18 to $0.24 overage (units-based)",
+      "residential_proxy": "About $9 to $12/GB (6 units per MB)",
+      "stealth_captcha_no_paid_plan": "CAPTCHA only, within 1,000 free units a month",
+      "subscription": "Yes, past 1,000 free units a month",
+      "hipaa_baa": "Available (listed under security and compliance)",
+      "self_host": "Yes. Docker or Kubernetes; commercial use needs a license",
+      "sources": ["https://www.browserless.io/pricing", "https://github.com/browserless/browserless"],
+      "checked": "2026-12-08"
+    },
+    {
+      "name": "Hyperbrowser",
+      "website": "https://www.hyperbrowser.ai",
+      "browser_hour": "$0.10",
+      "residential_proxy": "$10/GB",
+      "stealth_captcha_no_paid_plan": "No. From the $30/mo plan",
+      "subscription": "Yes, past 5,000 free credits",
+      "hipaa_baa": "None listed",
+      "self_host": "None listed",
+      "sources": ["https://www.hyperbrowser.ai/pricing"],
+      "checked": "2026-12-08"
+    },
+    {
+      "name": "Kernel",
+      "website": "https://www.kernel.sh",
+      "browser_hour": "$0.48 headful (default), $0.06 headless, billed per second",
+      "residential_proxy": "No per-GB price; capped at 5 GB ($30/mo) or 20 GB ($200/mo)",
+      "stealth_captcha_no_paid_plan": "Yes",
+      "subscription": "No",
+      "hipaa_baa": "Enterprise plan",
+      "self_host": "Browser image is open source (Apache-2.0), runs in Docker",
+      "sources": ["https://www.kernel.sh/docs/info/pricing", "https://github.com/kernel/kernel-images"],
+      "checked": "2026-12-08"
+    },
+    {
+      "name": "Steel",
+      "website": "https://steel.dev",
+      "browser_hour": "$0.10, or $0.08 on the $250/mo plan",
+      "residential_proxy": "$10/GB, or $6/GB on the $250/mo plan",
+      "stealth_captcha_no_paid_plan": "No. Stealth browser on Enterprise; CAPTCHA $3 per 1,000",
+      "subscription": "No, pay as you go after $30 one-time credits",
+      "hipaa_baa": "$250/mo Scale plan or Enterprise",
+      "self_host": "Yes. steel-browser is open source (Apache-2.0), runs in Docker",
+      "sources": ["https://steel.dev/pricing", "https://github.com/steel-dev/steel-browser"],
+      "checked": "2026-12-08"
+    }
+  ]
+}
